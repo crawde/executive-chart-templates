@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#5 · 2026-11-28): Healthcare
+## Latest Drop (#7 · 2026-11-29): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/point-compass.webp" width="260" alt="Waffle Matrix" />](https://chartforgeai.com/charts/point-compass) | **Waffle Matrix**<br/><sub>Multi-panel 10×10 dot waffle grids visualizing exact percentage shares side by side.</sub> | `Dot Waffle` | [Customize →](https://chartforgeai.com/charts/point-compass) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-31.webp" width="260" alt="GLP-1s Bite into Snack and Drink Sales" />](https://chartforgeai.com/charts/bar-cadence-31) | **GLP-1s Bite into Snack and Drink Sales**<br/><sub>Glucagon-like peptide-1 adoption could most affect the consumption of high-calorie, high-s…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-31) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-64.webp" width="260" alt="Shaping a Healthier World" />](https://chartforgeai.com/charts/chart-mosaic-64) | **Shaping a Healthier World**<br/><sub>There is an opportunity to bend the disease burden curve.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-64) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-11.webp" width="260" alt="Strengthening Nurse Leadership" />](https://chartforgeai.com/charts/pillar-cadence-11) | **Strengthening Nurse Leadership**<br/><sub>Not feeling valued by leaders and by organizations are among the top three factors influen…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-11) |
-| [<img src="https://chartforgeai.com/samples/charter/bubble-orbit.webp" width="260" alt="Bubble Orbit" />](https://chartforgeai.com/charts/bubble-orbit) | **Bubble Orbit**<br/><sub>Circular radial bubble orbit comparing proportional magnitudes clockwise from largest to s…</sub> | `Radial Ring` | [Customize →](https://chartforgeai.com/charts/bubble-orbit) |
+| [<img src="https://chartforgeai.com/samples/charter/stacked-ledger.webp" width="260" alt="Stacked Ledger" />](https://chartforgeai.com/charts/stacked-ledger) | **Stacked Ledger**<br/><sub>Ranked horizontal stacked bars comparing two series with exact row totals and a right-hand…</sub> | `Stacked Bar` | [Customize →](https://chartforgeai.com/charts/stacked-ledger) |
+| [<img src="https://chartforgeai.com/samples/charter/stacked-pillars.webp" width="260" alt="Stacked Pillars" />](https://chartforgeai.com/charts/stacked-pillars) | **Stacked Pillars**<br/><sub>Seven 100% stacked vertical columns with direct inside labels and a clean right-hand total…</sub> | `100% Columns` | [Customize →](https://chartforgeai.com/charts/stacked-pillars) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-43.webp" width="260" alt="Growth Is Elusive for Many Black Owned Brands" />](https://chartforgeai.com/charts/point-compass-43) | **Growth Is Elusive for Many Black Owned Brands**<br/><sub>Dots & Bubbles editorial layout for consumer & retail — customize theme colors, upload CSV…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-43) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-12.webp" width="260" alt="Marketing Misgivings" />](https://chartforgeai.com/charts/chart-mosaic-12) | **Marketing Misgivings**<br/><sub>Fewer executives than in the prior survey believe that marketing is clearly defined and un…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-12) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-41.webp" width="260" alt="Beauty's Elusive Billion" />](https://chartforgeai.com/charts/bar-cadence-41) | **Beauty's Elusive Billion**<br/><sub>Skin care has the largest pipeline of scaled brands, with 89 that reached the $70 million …</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-41) |
 
-👉 **[Read full Drop #5 breakdown](./drops/drop-005-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #7 breakdown](./drops/drop-007-consumer-retail-growth.md)**
 
 ---
 
