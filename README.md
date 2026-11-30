@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#7 · 2026-11-29): Consumer & Retail
+## Latest Drop (#9 · 2026-11-30): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/stacked-ledger.webp" width="260" alt="Stacked Ledger" />](https://chartforgeai.com/charts/stacked-ledger) | **Stacked Ledger**<br/><sub>Ranked horizontal stacked bars comparing two series with exact row totals and a right-hand…</sub> | `Stacked Bar` | [Customize →](https://chartforgeai.com/charts/stacked-ledger) |
-| [<img src="https://chartforgeai.com/samples/charter/stacked-pillars.webp" width="260" alt="Stacked Pillars" />](https://chartforgeai.com/charts/stacked-pillars) | **Stacked Pillars**<br/><sub>Seven 100% stacked vertical columns with direct inside labels and a clean right-hand total…</sub> | `100% Columns` | [Customize →](https://chartforgeai.com/charts/stacked-pillars) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-43.webp" width="260" alt="Growth Is Elusive for Many Black Owned Brands" />](https://chartforgeai.com/charts/point-compass-43) | **Growth Is Elusive for Many Black Owned Brands**<br/><sub>Dots & Bubbles editorial layout for consumer & retail — customize theme colors, upload CSV…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-43) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-12.webp" width="260" alt="Marketing Misgivings" />](https://chartforgeai.com/charts/chart-mosaic-12) | **Marketing Misgivings**<br/><sub>Fewer executives than in the prior survey believe that marketing is clearly defined and un…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-12) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-41.webp" width="260" alt="Beauty's Elusive Billion" />](https://chartforgeai.com/charts/bar-cadence-41) | **Beauty's Elusive Billion**<br/><sub>Skin care has the largest pipeline of scaled brands, with 89 that reached the $70 million …</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-41) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-39.webp" width="260" alt="AI Job Losses Fall Short of Forecasts" />](https://chartforgeai.com/charts/bar-cadence-39) | **AI Job Losses Fall Short of Forecasts**<br/><sub>Last year’s respondents overestimated AI’s impact on head count, and expected reductions i…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-39) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-03.webp" width="260" alt="Deep Tech's Speed Advantage" />](https://chartforgeai.com/charts/point-compass-03) | **Deep Tech's Speed Advantage**<br/><sub>European deep-tech start-ups are reaching $1 billion valuation more quickly than their reg…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-03) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-78.webp" width="260" alt="Human Skills in the Age of Automation" />](https://chartforgeai.com/charts/chart-mosaic-78) | **Human Skills in the Age of Automation**<br/><sub>Our Skill Change Index assesses how automation exposure varies across skills.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-78) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-67.webp" width="260" alt="Scaling Smart Roads" />](https://chartforgeai.com/charts/pillar-cadence-67) | **Scaling Smart Roads**<br/><sub>Maturity of the adoption of smart-road technologies varies widely.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-67) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-33.webp" width="260" alt="From Likes to Buys" />](https://chartforgeai.com/charts/bar-cadence-33) | **From Likes to Buys**<br/><sub>Despite their growing role in product research, consumers don’t trust social media and gen…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-33) |
 
-👉 **[Read full Drop #7 breakdown](./drops/drop-007-consumer-retail-growth.md)**
+👉 **[Read full Drop #9 breakdown](./drops/drop-009-ai-and-compute-strategy.md)**
 
 ---
 
