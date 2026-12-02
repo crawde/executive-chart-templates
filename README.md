@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#11 · 2026-12-01): Energy & Climate
+## Latest Drop (#13 · 2026-12-02): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/layered-curves-02.webp" width="260" alt="Heating's Hot Challenge" />](https://chartforgeai.com/charts/layered-curves-02) | **Heating's Hot Challenge**<br/><sub>In a 2-stage interactive stacked area chart, the 1st panel shows the projected breakdown o…</sub> | `Lines & Areas` | [Customize →](https://chartforgeai.com/charts/layered-curves-02) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-227.webp" width="260" alt="Greener Buildings Better Profits" />](https://chartforgeai.com/charts/chart-mosaic-227) | **Greener Buildings Better Profits**<br/><sub>A proportional square diagram tree map shows a breakdown of the net present value improvem…</sub> | `Maps & Networks` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-227) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-30.webp" width="260" alt="Powering AI with Brain Capital" />](https://chartforgeai.com/charts/pillar-cadence-30) | **Powering AI with Brain Capital**<br/><sub>The burden of brain health conditions varies across the course of life.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-30) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-34.webp" width="260" alt="America Powered to Compete" />](https://chartforgeai.com/charts/bar-cadence-34) | **America Powered to Compete**<br/><sub>Different fuels powered each chapter of the United States' competitiveness.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-34) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-72.webp" width="260" alt="Geopolitics Tops Economic Growth Risks" />](https://chartforgeai.com/charts/chart-mosaic-72) | **Geopolitics Tops Economic Growth Risks**<br/><sub>Geopolitical instability is the primary perceived disruption to global economic growth; fo…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-72) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-29.webp" width="260" alt="How Scaling Care Can Reduce Disease Burden" />](https://chartforgeai.com/charts/bar-cadence-29) | **How Scaling Care Can Reduce Disease Burden**<br/><sub>How scaling care can reduce disease burden</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-29) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-62.webp" width="260" alt="Personalizing Care to Restore Consumer Trust" />](https://chartforgeai.com/charts/chart-mosaic-62) | **Personalizing Care to Restore Consumer Trust**<br/><sub>Different consumer groups have varying expectations, making personalizing healthcare exper…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-62) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-28.webp" width="260" alt="Vaccine Development and the Two Hour Marathon" />](https://chartforgeai.com/charts/point-compass-28) | **Vaccine Development and the Two Hour Marathon**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-28) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-06.webp" width="260" alt="Young Minds Heavy Mental Burdens" />](https://chartforgeai.com/charts/pillar-cadence-06) | **Young Minds Heavy Mental Burdens**<br/><sub>Over half of the primary disease burden of mental health conditions is attributed to indiv…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-06) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-23.webp" width="260" alt="Aging Meets Healthcare Capacity Crunch" />](https://chartforgeai.com/charts/bar-cadence-23) | **Aging Meets Healthcare Capacity Crunch**<br/><sub>Because nearly all baby boomers are now on Medicare, the eldest and highest-cost segments …</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-23) |
 
-👉 **[Read full Drop #11 breakdown](./drops/drop-011-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #13 breakdown](./drops/drop-013-healthcare-biotech-outcomes.md)**
 
 ---
 
