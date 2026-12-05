@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#17 · 2026-12-04): AI & Tech
+## Latest Drop (#19 · 2026-12-05): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-295.webp" width="260" alt="Quantum Investment Surge" />](https://chartforgeai.com/charts/chart-mosaic-295) | **Quantum Investment Surge**<br/><sub>Private investment in quantum technology start-ups is booming, driven by capital market de…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-295) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-27.webp" width="260" alt="The Quantum Leap for Communication" />](https://chartforgeai.com/charts/bar-cadence-27) | **The Quantum Leap for Communication**<br/><sub>The quantum communications market is projected to reach $11 billion to $15 billion by 2035…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-27) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-26.webp" width="260" alt="Bankings AI Angst" />](https://chartforgeai.com/charts/pillar-cadence-26) | **Bankings AI Angst**<br/><sub>If banks do nothing to mitigate AI’s impact, value pools could drop.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-26) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-04.webp" width="260" alt="Travel Planning Gets an AI Upgrade" />](https://chartforgeai.com/charts/point-compass-04) | **Travel Planning Gets an AI Upgrade**<br/><sub>Data indicates positive trends for the adoption of, satisfaction with, and efficacy of AI …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-04) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-75.webp" width="260" alt="The AI Advantage in B2B Pricing" />](https://chartforgeai.com/charts/chart-mosaic-75) | **The AI Advantage in B2B Pricing**<br/><sub>Gen AI is more mature, but an agentic AI breakthrough in pricing is on the horizon.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-75) |
+| [<img src="https://chartforgeai.com/samples/charter/line-cadence-06.webp" width="260" alt="Power Surge" />](https://chartforgeai.com/charts/line-cadence-06) | **Power Surge**<br/><sub>A 5-panel interactive line chart shows adoption projections by 2030 of 5 key technologies …</sub> | `Lines & Areas` | [Customize →](https://chartforgeai.com/charts/line-cadence-06) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-28.webp" width="260" alt="Headwinds or a Healthcare Renaissance" />](https://chartforgeai.com/charts/pillar-cadence-28) | **Headwinds or a Healthcare Renaissance**<br/><sub>In 2024, Medicare and Medicaid accounted for almost a quarter of the federal budget, and t…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-28) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-25.webp" width="260" alt="Building the AI Powered Organization" />](https://chartforgeai.com/charts/bar-cadence-25) | **Building the AI Powered Organization**<br/><sub>Survey respondents cited concerns about AI, ethical concerns, and organizational challenge…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-25) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-53.webp" width="260" alt="Uneven Emissions Trends" />](https://chartforgeai.com/charts/chart-mosaic-53) | **Uneven Emissions Trends**<br/><sub>Global emissions have increased by 9 percent since 2015, but there are stark differences …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-53) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-16.webp" width="260" alt="Global Lighthouse Network Members Have Led the Way in…" />](https://chartforgeai.com/charts/point-compass-16) | **Global Lighthouse Network Members Have Led the Way in…**<br/><sub>Dots & Bubbles editorial layout for energy & climate — customize theme colors, upload CSV/…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-16) |
 
-👉 **[Read full Drop #17 breakdown](./drops/drop-017-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #19 breakdown](./drops/drop-019-clean-energy-grid-transition.md)**
 
 ---
 
