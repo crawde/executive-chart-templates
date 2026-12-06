@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#19 · 2026-12-05): Energy & Climate
+## Latest Drop (#21 · 2026-12-06): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/line-cadence-06.webp" width="260" alt="Power Surge" />](https://chartforgeai.com/charts/line-cadence-06) | **Power Surge**<br/><sub>A 5-panel interactive line chart shows adoption projections by 2030 of 5 key technologies …</sub> | `Lines & Areas` | [Customize →](https://chartforgeai.com/charts/line-cadence-06) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-28.webp" width="260" alt="Headwinds or a Healthcare Renaissance" />](https://chartforgeai.com/charts/pillar-cadence-28) | **Headwinds or a Healthcare Renaissance**<br/><sub>In 2024, Medicare and Medicaid accounted for almost a quarter of the federal budget, and t…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-28) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-25.webp" width="260" alt="Building the AI Powered Organization" />](https://chartforgeai.com/charts/bar-cadence-25) | **Building the AI Powered Organization**<br/><sub>Survey respondents cited concerns about AI, ethical concerns, and organizational challenge…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-25) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-53.webp" width="260" alt="Uneven Emissions Trends" />](https://chartforgeai.com/charts/chart-mosaic-53) | **Uneven Emissions Trends**<br/><sub>Global emissions have increased by 9 percent since 2015, but there are stark differences …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-53) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-16.webp" width="260" alt="Global Lighthouse Network Members Have Led the Way in…" />](https://chartforgeai.com/charts/point-compass-16) | **Global Lighthouse Network Members Have Led the Way in…**<br/><sub>Dots & Bubbles editorial layout for energy & climate — customize theme colors, upload CSV/…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-16) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-22.webp" width="260" alt="India Pharma's Growth Markets" />](https://chartforgeai.com/charts/bar-cadence-22) | **India Pharma's Growth Markets**<br/><sub>Pharma sales in emerging markets are expected to grow at twice the global average between …</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-22) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-55.webp" width="260" alt="A New Dose for Pharmacies" />](https://chartforgeai.com/charts/chart-mosaic-55) | **A New Dose for Pharmacies**<br/><sub>The number of US retail pharmacy locations has declined since 2017</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-55) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-27.webp" width="260" alt="Clinical Trials for Rare Cancers Can Struggle to Find…" />](https://chartforgeai.com/charts/point-compass-27) | **Clinical Trials for Rare Cancers Can Struggle to Find…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-27) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-90.webp" width="260" alt="A PE Pharma Deal Decline" />](https://chartforgeai.com/charts/pillar-cadence-90) | **A PE Pharma Deal Decline**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-90) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-68.webp" width="260" alt="The High Cost of Missed Prevention" />](https://chartforgeai.com/charts/bar-cadence-68) | **The High Cost of Missed Prevention**<br/><sub>Improving women’s preventive health screenings across only five specialties represents a $…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-68) |
 
-👉 **[Read full Drop #19 breakdown](./drops/drop-019-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #21 breakdown](./drops/drop-021-healthcare-biotech-outcomes.md)**
 
 ---
 
