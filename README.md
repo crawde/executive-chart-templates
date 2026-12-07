@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#21 · 2026-12-06): Healthcare
+## Latest Drop (#23 · 2026-12-07): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-22.webp" width="260" alt="India Pharma's Growth Markets" />](https://chartforgeai.com/charts/bar-cadence-22) | **India Pharma's Growth Markets**<br/><sub>Pharma sales in emerging markets are expected to grow at twice the global average between …</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-22) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-55.webp" width="260" alt="A New Dose for Pharmacies" />](https://chartforgeai.com/charts/chart-mosaic-55) | **A New Dose for Pharmacies**<br/><sub>The number of US retail pharmacy locations has declined since 2017</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-55) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-27.webp" width="260" alt="Clinical Trials for Rare Cancers Can Struggle to Find…" />](https://chartforgeai.com/charts/point-compass-27) | **Clinical Trials for Rare Cancers Can Struggle to Find…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-27) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-90.webp" width="260" alt="A PE Pharma Deal Decline" />](https://chartforgeai.com/charts/pillar-cadence-90) | **A PE Pharma Deal Decline**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-90) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-68.webp" width="260" alt="The High Cost of Missed Prevention" />](https://chartforgeai.com/charts/bar-cadence-68) | **The High Cost of Missed Prevention**<br/><sub>Improving women’s preventive health screenings across only five specialties represents a $…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-68) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-14.webp" width="260" alt="Targeted Ads Take Off" />](https://chartforgeai.com/charts/pillar-cadence-14) | **Targeted Ads Take Off**<br/><sub>Commerce media in the United States is expected to grow to more than $100 billion by 2027,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-14) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-11.webp" width="260" alt="What Travelers Want" />](https://chartforgeai.com/charts/bar-cadence-11) | **What Travelers Want**<br/><sub>Travelers consider many factors when assessing an airline ticket bundle.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-11) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-972.webp" width="260" alt="The Retailer Shuffle" />](https://chartforgeai.com/charts/chart-mosaic-972) | **The Retailer Shuffle**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-972) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-12.webp" width="260" alt="Growth Gains for Budget Airlines" />](https://chartforgeai.com/charts/pillar-cadence-12) | **Growth Gains for Budget Airlines**<br/><sub>Low-cost airlines have steadily increased share across most regions.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-12) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-83.webp" width="260" alt="Luxury's Lull" />](https://chartforgeai.com/charts/bar-cadence-83) | **Luxury's Lull**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-83) |
 
-👉 **[Read full Drop #21 breakdown](./drops/drop-021-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #23 breakdown](./drops/drop-023-consumer-retail-growth.md)**
 
 ---
 
