@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#23 · 2026-12-07): Consumer & Retail
+## Latest Drop (#25 · 2026-12-08): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-14.webp" width="260" alt="Targeted Ads Take Off" />](https://chartforgeai.com/charts/pillar-cadence-14) | **Targeted Ads Take Off**<br/><sub>Commerce media in the United States is expected to grow to more than $100 billion by 2027,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-14) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-11.webp" width="260" alt="What Travelers Want" />](https://chartforgeai.com/charts/bar-cadence-11) | **What Travelers Want**<br/><sub>Travelers consider many factors when assessing an airline ticket bundle.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-11) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-972.webp" width="260" alt="The Retailer Shuffle" />](https://chartforgeai.com/charts/chart-mosaic-972) | **The Retailer Shuffle**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-972) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-12.webp" width="260" alt="Growth Gains for Budget Airlines" />](https://chartforgeai.com/charts/pillar-cadence-12) | **Growth Gains for Budget Airlines**<br/><sub>Low-cost airlines have steadily increased share across most regions.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-12) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-83.webp" width="260" alt="Luxury's Lull" />](https://chartforgeai.com/charts/bar-cadence-83) | **Luxury's Lull**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-83) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-30.webp" width="260" alt="AI Agents Raise Cybersecurity Stakes" />](https://chartforgeai.com/charts/bar-cadence-30) | **AI Agents Raise Cybersecurity Stakes**<br/><sub>Agentic AI spend could rise to 15 percent of enterprise cybersecurity budgets in next thre…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-30) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-74.webp" width="260" alt="The 2 Trillion Dollar FinTech Future" />](https://chartforgeai.com/charts/chart-mosaic-74) | **The 2 Trillion Dollar FinTech Future**<br/><sub>The year 2025 marks the start of the fifth age of fintech</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-74) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-45.webp" width="260" alt="Digital Attackers Bring it On" />](https://chartforgeai.com/charts/point-compass-45) | **Digital Attackers Bring it On**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-45) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-32.webp" width="260" alt="MedTech Trails Market" />](https://chartforgeai.com/charts/pillar-cadence-32) | **MedTech Trails Market**<br/><sub>Medtech lags other major industries across multiple measures of financial performance.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-32) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-28.webp" width="260" alt="Shopping Gets an AI Assist" />](https://chartforgeai.com/charts/bar-cadence-28) | **Shopping Gets an AI Assist**<br/><sub>Among US consumers using AI, more than a third said they used it to research general topic…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-28) |
 
-👉 **[Read full Drop #23 breakdown](./drops/drop-023-consumer-retail-growth.md)**
+👉 **[Read full Drop #25 breakdown](./drops/drop-025-ai-and-compute-strategy.md)**
 
 ---
 
