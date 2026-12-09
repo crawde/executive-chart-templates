@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#25 · 2026-12-08): AI & Tech
+## Latest Drop (#27 · 2026-12-09): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-30.webp" width="260" alt="AI Agents Raise Cybersecurity Stakes" />](https://chartforgeai.com/charts/bar-cadence-30) | **AI Agents Raise Cybersecurity Stakes**<br/><sub>Agentic AI spend could rise to 15 percent of enterprise cybersecurity budgets in next thre…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-30) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-74.webp" width="260" alt="The 2 Trillion Dollar FinTech Future" />](https://chartforgeai.com/charts/chart-mosaic-74) | **The 2 Trillion Dollar FinTech Future**<br/><sub>The year 2025 marks the start of the fifth age of fintech</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-74) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-45.webp" width="260" alt="Digital Attackers Bring it On" />](https://chartforgeai.com/charts/point-compass-45) | **Digital Attackers Bring it On**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-45) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-32.webp" width="260" alt="MedTech Trails Market" />](https://chartforgeai.com/charts/pillar-cadence-32) | **MedTech Trails Market**<br/><sub>Medtech lags other major industries across multiple measures of financial performance.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-32) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-28.webp" width="260" alt="Shopping Gets an AI Assist" />](https://chartforgeai.com/charts/bar-cadence-28) | **Shopping Gets an AI Assist**<br/><sub>Among US consumers using AI, more than a third said they used it to research general topic…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-28) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-65.webp" width="260" alt="Data Centers Prep for Power" />](https://chartforgeai.com/charts/pillar-cadence-65) | **Data Centers Prep for Power**<br/><sub>The value pool for data center power conversion equipment is expected to reach about $29 b…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-65) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-293.webp" width="260" alt="Recharging the Battery Supply Chain" />](https://chartforgeai.com/charts/chart-mosaic-293) | **Recharging the Battery Supply Chain**<br/><sub>The battery industry can be broken down into different segments, geographies, technologies…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-293) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-14.webp" width="260" alt="Racing to EV Production" />](https://chartforgeai.com/charts/bar-cadence-14) | **Racing to EV Production**<br/><sub>New electric vehicle OEMs develop products in just 24 months—up to twice as fast as China’…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-14) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-25.webp" width="260" alt="Future Fuels and Forces" />](https://chartforgeai.com/charts/pillar-cadence-25) | **Future Fuels and Forces**<br/><sub>Renewables have the potential to provide 61 to 67 percent of the 2050 global power mix.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-25) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-23.webp" width="260" alt="Revving up Europe's Automotive Edge" />](https://chartforgeai.com/charts/pillar-cadence-23) | **Revving up Europe's Automotive Edge**<br/><sub>Compared with Europe and the United States, China has captured a significant share of upst…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-23) |
 
-👉 **[Read full Drop #25 breakdown](./drops/drop-025-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #27 breakdown](./drops/drop-027-clean-energy-grid-transition.md)**
 
 ---
 
