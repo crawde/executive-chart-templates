@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#27 · 2026-12-09): Energy & Climate
+## Latest Drop (#29 · 2026-12-10): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-65.webp" width="260" alt="Data Centers Prep for Power" />](https://chartforgeai.com/charts/pillar-cadence-65) | **Data Centers Prep for Power**<br/><sub>The value pool for data center power conversion equipment is expected to reach about $29 b…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-65) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-293.webp" width="260" alt="Recharging the Battery Supply Chain" />](https://chartforgeai.com/charts/chart-mosaic-293) | **Recharging the Battery Supply Chain**<br/><sub>The battery industry can be broken down into different segments, geographies, technologies…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-293) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-14.webp" width="260" alt="Racing to EV Production" />](https://chartforgeai.com/charts/bar-cadence-14) | **Racing to EV Production**<br/><sub>New electric vehicle OEMs develop products in just 24 months—up to twice as fast as China’…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-14) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-25.webp" width="260" alt="Future Fuels and Forces" />](https://chartforgeai.com/charts/pillar-cadence-25) | **Future Fuels and Forces**<br/><sub>Renewables have the potential to provide 61 to 67 percent of the 2050 global power mix.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-25) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-23.webp" width="260" alt="Revving up Europe's Automotive Edge" />](https://chartforgeai.com/charts/pillar-cadence-23) | **Revving up Europe's Automotive Edge**<br/><sub>Compared with Europe and the United States, China has captured a significant share of upst…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-23) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-58.webp" width="260" alt="Clinical Trials Without Borders" />](https://chartforgeai.com/charts/chart-mosaic-58) | **Clinical Trials Without Borders**<br/><sub>Since 2008, the distribution of clinical trial sites has become more global, with a growin…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-58) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-10.webp" width="260" alt="Healthcare Workers a Critical Shortfall" />](https://chartforgeai.com/charts/bar-cadence-10) | **Healthcare Workers a Critical Shortfall**<br/><sub>Closing the healthcare worker shortage adds up to 189 million years to life and $1.1 trill…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-10) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-20.webp" width="260" alt="In 2020 COVID-19 Deaths Were Eight Times Greater Than a…" />](https://chartforgeai.com/charts/point-compass-20) | **In 2020 COVID-19 Deaths Were Eight Times Greater Than a…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-20) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-87.webp" width="260" alt="Pharma's Rx for R&D" />](https://chartforgeai.com/charts/pillar-cadence-87) | **Pharma's Rx for R&D**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-87) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-21.webp" width="260" alt="Mind over Matter How the World Developed COVID-19…" />](https://chartforgeai.com/charts/point-compass-21) | **Mind over Matter How the World Developed COVID-19…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-21) |
 
-👉 **[Read full Drop #27 breakdown](./drops/drop-027-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #29 breakdown](./drops/drop-029-healthcare-biotech-outcomes.md)**
 
 ---
 
