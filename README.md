@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#29 · 2026-12-10): Healthcare
+## Latest Drop (#31 · 2026-12-11): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-58.webp" width="260" alt="Clinical Trials Without Borders" />](https://chartforgeai.com/charts/chart-mosaic-58) | **Clinical Trials Without Borders**<br/><sub>Since 2008, the distribution of clinical trial sites has become more global, with a growin…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-58) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-10.webp" width="260" alt="Healthcare Workers a Critical Shortfall" />](https://chartforgeai.com/charts/bar-cadence-10) | **Healthcare Workers a Critical Shortfall**<br/><sub>Closing the healthcare worker shortage adds up to 189 million years to life and $1.1 trill…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-10) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-20.webp" width="260" alt="In 2020 COVID-19 Deaths Were Eight Times Greater Than a…" />](https://chartforgeai.com/charts/point-compass-20) | **In 2020 COVID-19 Deaths Were Eight Times Greater Than a…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-20) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-87.webp" width="260" alt="Pharma's Rx for R&D" />](https://chartforgeai.com/charts/pillar-cadence-87) | **Pharma's Rx for R&D**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-87) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-21.webp" width="260" alt="Mind over Matter How the World Developed COVID-19…" />](https://chartforgeai.com/charts/point-compass-21) | **Mind over Matter How the World Developed COVID-19…**<br/><sub>Dots & Bubbles editorial layout for healthcare — customize theme colors, upload CSV/JSON, …</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-21) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-288.webp" width="260" alt="Is Nearshoring in Fashion" />](https://chartforgeai.com/charts/pillar-cadence-288) | **Is Nearshoring in Fashion**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-288) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-215.webp" width="260" alt="Have No Car Will Travel" />](https://chartforgeai.com/charts/bar-cadence-215) | **Have No Car Will Travel**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-215) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-961.webp" width="260" alt="Is Nyc Out of Fashion" />](https://chartforgeai.com/charts/chart-mosaic-961) | **Is Nyc Out of Fashion**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-961) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-49.webp" width="260" alt="What's in Your Cart" />](https://chartforgeai.com/charts/bar-cadence-49) | **What's in Your Cart**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-49) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-171.webp" width="260" alt="The Ship Has Sailed but Many US Shoppers Won't Wait" />](https://chartforgeai.com/charts/bar-cadence-171) | **The Ship Has Sailed but Many US Shoppers Won't Wait**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-171) |
 
-👉 **[Read full Drop #29 breakdown](./drops/drop-029-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #31 breakdown](./drops/drop-031-consumer-retail-growth.md)**
 
 ---
 
