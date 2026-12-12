@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#31 · 2026-12-11): Consumer & Retail
+## Latest Drop (#33 · 2026-12-12): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-288.webp" width="260" alt="Is Nearshoring in Fashion" />](https://chartforgeai.com/charts/pillar-cadence-288) | **Is Nearshoring in Fashion**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-288) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-215.webp" width="260" alt="Have No Car Will Travel" />](https://chartforgeai.com/charts/bar-cadence-215) | **Have No Car Will Travel**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-215) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-961.webp" width="260" alt="Is Nyc Out of Fashion" />](https://chartforgeai.com/charts/chart-mosaic-961) | **Is Nyc Out of Fashion**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-961) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-49.webp" width="260" alt="What's in Your Cart" />](https://chartforgeai.com/charts/bar-cadence-49) | **What's in Your Cart**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-49) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-171.webp" width="260" alt="The Ship Has Sailed but Many US Shoppers Won't Wait" />](https://chartforgeai.com/charts/bar-cadence-171) | **The Ship Has Sailed but Many US Shoppers Won't Wait**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-171) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-67.webp" width="260" alt="The High Growth Fields Transforming the Economy" />](https://chartforgeai.com/charts/chart-mosaic-67) | **The High Growth Fields Transforming the Economy**<br/><sub>Semiconductors and digital advertising accounted for more than half of the approximately $…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-67) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-24.webp" width="260" alt="Computing to Propel Chip Boom" />](https://chartforgeai.com/charts/bar-cadence-24) | **Computing to Propel Chip Boom**<br/><sub>The semiconductor market could reach a value of $1.6 trillion by 2030.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-24) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-21.webp" width="260" alt="The AI Price Is Right" />](https://chartforgeai.com/charts/pillar-cadence-21) | **The AI Price Is Right**<br/><sub>In the emerging, AI-driven software era, providers have a wide range of consumption-pricin…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-21) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-29.webp" width="260" alt="Ditching the Digital Cart for the Checkout Line" />](https://chartforgeai.com/charts/point-compass-29) | **Ditching the Digital Cart for the Checkout Line**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-29) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-66.webp" width="260" alt="AI Related Goods Lead Global Trade Growth" />](https://chartforgeai.com/charts/chart-mosaic-66) | **AI Related Goods Lead Global Trade Growth**<br/><sub>Trade in advanced manufactured goods—especially AI—grew fastest.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-66) |
 
-👉 **[Read full Drop #31 breakdown](./drops/drop-031-consumer-retail-growth.md)**
+👉 **[Read full Drop #33 breakdown](./drops/drop-033-ai-and-compute-strategy.md)**
 
 ---
 
