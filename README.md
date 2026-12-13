@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#33 · 2026-12-12): AI & Tech
+## Latest Drop (#35 · 2026-12-13): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-67.webp" width="260" alt="The High Growth Fields Transforming the Economy" />](https://chartforgeai.com/charts/chart-mosaic-67) | **The High Growth Fields Transforming the Economy**<br/><sub>Semiconductors and digital advertising accounted for more than half of the approximately $…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-67) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-24.webp" width="260" alt="Computing to Propel Chip Boom" />](https://chartforgeai.com/charts/bar-cadence-24) | **Computing to Propel Chip Boom**<br/><sub>The semiconductor market could reach a value of $1.6 trillion by 2030.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-24) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-21.webp" width="260" alt="The AI Price Is Right" />](https://chartforgeai.com/charts/pillar-cadence-21) | **The AI Price Is Right**<br/><sub>In the emerging, AI-driven software era, providers have a wide range of consumption-pricin…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-21) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-29.webp" width="260" alt="Ditching the Digital Cart for the Checkout Line" />](https://chartforgeai.com/charts/point-compass-29) | **Ditching the Digital Cart for the Checkout Line**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-29) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-66.webp" width="260" alt="AI Related Goods Lead Global Trade Growth" />](https://chartforgeai.com/charts/chart-mosaic-66) | **AI Related Goods Lead Global Trade Growth**<br/><sub>Trade in advanced manufactured goods—especially AI—grew fastest.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-66) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-17.webp" width="260" alt="Decarbonizing a Material World" />](https://chartforgeai.com/charts/pillar-cadence-17) | **Decarbonizing a Material World**<br/><sub>Processing accounts for the majority of materials emissions, but the magnitude and distrib…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-17) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-15.webp" width="260" alt="The Road Ahead for Mobility Investment" />](https://chartforgeai.com/charts/bar-cadence-15) | **The Road Ahead for Mobility Investment**<br/><sub>Electrified, shared, and autonomous continue to be the main clusters for future-mobility i…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-15) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-50.webp" width="260" alt="Made in India for the EV Age" />](https://chartforgeai.com/charts/chart-mosaic-50) | **Made in India for the EV Age**<br/><sub>New-energy vehicle sales are expected to grow at approximately 45 percent CAGR in the Indi…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-50) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-07.webp" width="260" alt="Watts Next for the United States" />](https://chartforgeai.com/charts/pillar-cadence-07) | **Watts Next for the United States**<br/><sub>US power demand is expected to increase up to 3.5 percent annually through 2040.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-07) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-40.webp" width="260" alt="China Powers Ahead in Energy Transition" />](https://chartforgeai.com/charts/chart-mosaic-40) | **China Powers Ahead in Energy Transition**<br/><sub>China remains the key driver of additions of low-emission technologies, and emerging marke…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-40) |
 
-👉 **[Read full Drop #33 breakdown](./drops/drop-033-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #35 breakdown](./drops/drop-035-clean-energy-grid-transition.md)**
 
 ---
 
