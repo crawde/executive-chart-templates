@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#35 · 2026-12-13): Energy & Climate
+## Latest Drop (#37 · 2026-12-14): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-17.webp" width="260" alt="Decarbonizing a Material World" />](https://chartforgeai.com/charts/pillar-cadence-17) | **Decarbonizing a Material World**<br/><sub>Processing accounts for the majority of materials emissions, but the magnitude and distrib…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-17) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-15.webp" width="260" alt="The Road Ahead for Mobility Investment" />](https://chartforgeai.com/charts/bar-cadence-15) | **The Road Ahead for Mobility Investment**<br/><sub>Electrified, shared, and autonomous continue to be the main clusters for future-mobility i…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-15) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-50.webp" width="260" alt="Made in India for the EV Age" />](https://chartforgeai.com/charts/chart-mosaic-50) | **Made in India for the EV Age**<br/><sub>New-energy vehicle sales are expected to grow at approximately 45 percent CAGR in the Indi…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-50) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-07.webp" width="260" alt="Watts Next for the United States" />](https://chartforgeai.com/charts/pillar-cadence-07) | **Watts Next for the United States**<br/><sub>US power demand is expected to increase up to 3.5 percent annually through 2040.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-07) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-40.webp" width="260" alt="China Powers Ahead in Energy Transition" />](https://chartforgeai.com/charts/chart-mosaic-40) | **China Powers Ahead in Energy Transition**<br/><sub>China remains the key driver of additions of low-emission technologies, and emerging marke…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-40) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-187.webp" width="260" alt="Healthcares Rough Ride" />](https://chartforgeai.com/charts/pillar-cadence-187) | **Healthcares Rough Ride**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-187) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-81.webp" width="260" alt="Caregivers Are Burning Out" />](https://chartforgeai.com/charts/bar-cadence-81) | **Caregivers Are Burning Out**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-81) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-38.webp" width="260" alt="Healing to Leading" />](https://chartforgeai.com/charts/chart-mosaic-38) | **Healing to Leading**<br/><sub>The desire for broader impact on patient care is a top motivator to pursue leadership amon…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-38) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-24.webp" width="260" alt="Stayin Alive and Well" />](https://chartforgeai.com/charts/chart-mosaic-24) | **Stayin Alive and Well**<br/><sub>Age-related diseases account for one-third of the total global burden of disease.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-24) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-21.webp" width="260" alt="Pharma Submission Speedup" />](https://chartforgeai.com/charts/chart-mosaic-21) | **Pharma Submission Speedup**<br/><sub>Today’s leading pharma companies are filing regulatory submissions up to three times faste…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-21) |
 
-👉 **[Read full Drop #35 breakdown](./drops/drop-035-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #37 breakdown](./drops/drop-037-healthcare-biotech-outcomes.md)**
 
 ---
 
