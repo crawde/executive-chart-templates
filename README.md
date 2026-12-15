@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#37 · 2026-12-14): Healthcare
+## Latest Drop (#39 · 2026-12-15): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-187.webp" width="260" alt="Healthcares Rough Ride" />](https://chartforgeai.com/charts/pillar-cadence-187) | **Healthcares Rough Ride**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-187) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-81.webp" width="260" alt="Caregivers Are Burning Out" />](https://chartforgeai.com/charts/bar-cadence-81) | **Caregivers Are Burning Out**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-81) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-38.webp" width="260" alt="Healing to Leading" />](https://chartforgeai.com/charts/chart-mosaic-38) | **Healing to Leading**<br/><sub>The desire for broader impact on patient care is a top motivator to pursue leadership amon…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-38) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-24.webp" width="260" alt="Stayin Alive and Well" />](https://chartforgeai.com/charts/chart-mosaic-24) | **Stayin Alive and Well**<br/><sub>Age-related diseases account for one-third of the total global burden of disease.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-24) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-21.webp" width="260" alt="Pharma Submission Speedup" />](https://chartforgeai.com/charts/chart-mosaic-21) | **Pharma Submission Speedup**<br/><sub>Today’s leading pharma companies are filing regulatory submissions up to three times faste…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-21) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-249.webp" width="260" alt="Diversifying the Beauty Market" />](https://chartforgeai.com/charts/pillar-cadence-249) | **Diversifying the Beauty Market**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-249) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-137.webp" width="260" alt="Large Consumer Goods Brands Need a 2021 Playbook" />](https://chartforgeai.com/charts/bar-cadence-137) | **Large Consumer Goods Brands Need a 2021 Playbook**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-137) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-950.webp" width="260" alt="Consumer Confidence Roller Coaster" />](https://chartforgeai.com/charts/chart-mosaic-950) | **Consumer Confidence Roller Coaster**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-950) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-47.webp" width="260" alt="Social Media Struggle Is Real for Gen Z" />](https://chartforgeai.com/charts/pillar-cadence-47) | **Social Media Struggle Is Real for Gen Z**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-47) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-175.webp" width="260" alt="Socially Conscious Shoppers" />](https://chartforgeai.com/charts/pillar-cadence-175) | **Socially Conscious Shoppers**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-175) |
 
-👉 **[Read full Drop #37 breakdown](./drops/drop-037-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #39 breakdown](./drops/drop-039-consumer-retail-growth.md)**
 
 ---
 
