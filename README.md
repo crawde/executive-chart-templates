@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#39 · 2026-12-15): Consumer & Retail
+## Latest Drop (#41 · 2026-12-16): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-249.webp" width="260" alt="Diversifying the Beauty Market" />](https://chartforgeai.com/charts/pillar-cadence-249) | **Diversifying the Beauty Market**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-249) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-137.webp" width="260" alt="Large Consumer Goods Brands Need a 2021 Playbook" />](https://chartforgeai.com/charts/bar-cadence-137) | **Large Consumer Goods Brands Need a 2021 Playbook**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-137) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-950.webp" width="260" alt="Consumer Confidence Roller Coaster" />](https://chartforgeai.com/charts/chart-mosaic-950) | **Consumer Confidence Roller Coaster**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-950) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-47.webp" width="260" alt="Social Media Struggle Is Real for Gen Z" />](https://chartforgeai.com/charts/pillar-cadence-47) | **Social Media Struggle Is Real for Gen Z**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-47) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-175.webp" width="260" alt="Socially Conscious Shoppers" />](https://chartforgeai.com/charts/pillar-cadence-175) | **Socially Conscious Shoppers**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-175) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-70.webp" width="260" alt="Aviations Talent Turbulence" />](https://chartforgeai.com/charts/chart-mosaic-70) | **Aviations Talent Turbulence**<br/><sub>A projected shortage of aviation maintenance technicians in 2029 could be mitigated by pro…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-70) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-19.webp" width="260" alt="Exec Endorsement Fuels AI Adoption" />](https://chartforgeai.com/charts/pillar-cadence-19) | **Exec Endorsement Fuels AI Adoption**<br/><sub>Companies leading in digital projects, including machine learning, benefit from executive …</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-19) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-20.webp" width="260" alt="Agentic AI Advantage for Pharma" />](https://chartforgeai.com/charts/bar-cadence-20) | **Agentic AI Advantage for Pharma**<br/><sub>AI agents can benefit roles in every clinical-development function.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-20) |
+| [<img src="https://chartforgeai.com/samples/charter/point-compass-15.webp" width="260" alt="Nigerians Are Increasingly Turning to FinTech" />](https://chartforgeai.com/charts/point-compass-15) | **Nigerians Are Increasingly Turning to FinTech**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-15) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-60.webp" width="260" alt="AI Meets M&A" />](https://chartforgeai.com/charts/chart-mosaic-60) | **AI Meets M&A**<br/><sub>M&A practitioners using gen AI are most excited about unlocking insights and streamlining …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-60) |
 
-👉 **[Read full Drop #39 breakdown](./drops/drop-039-consumer-retail-growth.md)**
+👉 **[Read full Drop #41 breakdown](./drops/drop-041-ai-and-compute-strategy.md)**
 
 ---
 
