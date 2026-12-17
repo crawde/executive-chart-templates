@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#41 · 2026-12-16): AI & Tech
+## Latest Drop (#43 · 2026-12-17): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-70.webp" width="260" alt="Aviations Talent Turbulence" />](https://chartforgeai.com/charts/chart-mosaic-70) | **Aviations Talent Turbulence**<br/><sub>A projected shortage of aviation maintenance technicians in 2029 could be mitigated by pro…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-70) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-19.webp" width="260" alt="Exec Endorsement Fuels AI Adoption" />](https://chartforgeai.com/charts/pillar-cadence-19) | **Exec Endorsement Fuels AI Adoption**<br/><sub>Companies leading in digital projects, including machine learning, benefit from executive …</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-19) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-20.webp" width="260" alt="Agentic AI Advantage for Pharma" />](https://chartforgeai.com/charts/bar-cadence-20) | **Agentic AI Advantage for Pharma**<br/><sub>AI agents can benefit roles in every clinical-development function.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-20) |
-| [<img src="https://chartforgeai.com/samples/charter/point-compass-15.webp" width="260" alt="Nigerians Are Increasingly Turning to FinTech" />](https://chartforgeai.com/charts/point-compass-15) | **Nigerians Are Increasingly Turning to FinTech**<br/><sub>Dots & Bubbles editorial layout for ai & tech — customize theme colors, upload CSV/JSON, o…</sub> | `Dots & Bubbles` | [Customize →](https://chartforgeai.com/charts/point-compass-15) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-60.webp" width="260" alt="AI Meets M&A" />](https://chartforgeai.com/charts/chart-mosaic-60) | **AI Meets M&A**<br/><sub>M&A practitioners using gen AI are most excited about unlocking insights and streamlining …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-60) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-05.webp" width="260" alt="Will Consumers Pay More for EVs" />](https://chartforgeai.com/charts/bar-cadence-05) | **Will Consumers Pay More for EVs**<br/><sub>Willingness to pay a premium for electric vehicles versus comparable combustion engine alt…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-05) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-73.webp" width="260" alt="Dairys Pragmatic Path" />](https://chartforgeai.com/charts/chart-mosaic-73) | **Dairys Pragmatic Path**<br/><sub>Across regions, emissions reduction is the primary focus of dairy companies’ sustainabilit…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-73) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-179.webp" width="260" alt="AI's Power Binge" />](https://chartforgeai.com/charts/pillar-cadence-179) | **AI's Power Binge**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-179) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-85.webp" width="260" alt="Europe's Energy Evolution" />](https://chartforgeai.com/charts/bar-cadence-85) | **Europe's Energy Evolution**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-85) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-190.webp" width="260" alt="The Sun Rises on Renewables" />](https://chartforgeai.com/charts/bar-cadence-190) | **The Sun Rises on Renewables**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-190) |
 
-👉 **[Read full Drop #41 breakdown](./drops/drop-041-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #43 breakdown](./drops/drop-043-clean-energy-grid-transition.md)**
 
 ---
 
