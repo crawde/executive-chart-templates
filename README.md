@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#43 · 2026-12-17): Energy & Climate
+## Latest Drop (#45 · 2026-12-18): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-05.webp" width="260" alt="Will Consumers Pay More for EVs" />](https://chartforgeai.com/charts/bar-cadence-05) | **Will Consumers Pay More for EVs**<br/><sub>Willingness to pay a premium for electric vehicles versus comparable combustion engine alt…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-05) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-73.webp" width="260" alt="Dairys Pragmatic Path" />](https://chartforgeai.com/charts/chart-mosaic-73) | **Dairys Pragmatic Path**<br/><sub>Across regions, emissions reduction is the primary focus of dairy companies’ sustainabilit…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-73) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-179.webp" width="260" alt="AI's Power Binge" />](https://chartforgeai.com/charts/pillar-cadence-179) | **AI's Power Binge**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-179) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-85.webp" width="260" alt="Europe's Energy Evolution" />](https://chartforgeai.com/charts/bar-cadence-85) | **Europe's Energy Evolution**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-85) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-190.webp" width="260" alt="The Sun Rises on Renewables" />](https://chartforgeai.com/charts/bar-cadence-190) | **The Sun Rises on Renewables**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-190) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-238.webp" width="260" alt="Broadening the Scope of Healthcare" />](https://chartforgeai.com/charts/bar-cadence-238) | **Broadening the Scope of Healthcare**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-238) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-08.webp" width="260" alt="Obesity's Growing but Unequal Burden" />](https://chartforgeai.com/charts/chart-mosaic-08) | **Obesity's Growing but Unequal Burden**<br/><sub>While obesity prevalence is increasing globally, the burden is growing unequally, with the…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-08) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-293.webp" width="260" alt="An Aging and Active Labor Force" />](https://chartforgeai.com/charts/pillar-cadence-293) | **An Aging and Active Labor Force**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-293) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-286.webp" width="260" alt="Bringing Nurses Back" />](https://chartforgeai.com/charts/pillar-cadence-286) | **Bringing Nurses Back**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-286) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-313.webp" width="260" alt="Healthier Women Healthier Economies" />](https://chartforgeai.com/charts/pillar-cadence-313) | **Healthier Women Healthier Economies**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-313) |
 
-👉 **[Read full Drop #43 breakdown](./drops/drop-043-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #45 breakdown](./drops/drop-045-healthcare-biotech-outcomes.md)**
 
 ---
 
