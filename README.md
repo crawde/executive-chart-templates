@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#45 · 2026-12-18): Healthcare
+## Latest Drop (#47 · 2026-12-19): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-238.webp" width="260" alt="Broadening the Scope of Healthcare" />](https://chartforgeai.com/charts/bar-cadence-238) | **Broadening the Scope of Healthcare**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-238) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-08.webp" width="260" alt="Obesity's Growing but Unequal Burden" />](https://chartforgeai.com/charts/chart-mosaic-08) | **Obesity's Growing but Unequal Burden**<br/><sub>While obesity prevalence is increasing globally, the burden is growing unequally, with the…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-08) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-293.webp" width="260" alt="An Aging and Active Labor Force" />](https://chartforgeai.com/charts/pillar-cadence-293) | **An Aging and Active Labor Force**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-293) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-286.webp" width="260" alt="Bringing Nurses Back" />](https://chartforgeai.com/charts/pillar-cadence-286) | **Bringing Nurses Back**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-286) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-313.webp" width="260" alt="Healthier Women Healthier Economies" />](https://chartforgeai.com/charts/pillar-cadence-313) | **Healthier Women Healthier Economies**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-313) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-204.webp" width="260" alt="Myth Busting in Marketing" />](https://chartforgeai.com/charts/bar-cadence-204) | **Myth Busting in Marketing**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-204) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-992.webp" width="260" alt="A Perfect Storm for Consumer Packaged Goods" />](https://chartforgeai.com/charts/chart-mosaic-992) | **A Perfect Storm for Consumer Packaged Goods**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-992) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-195.webp" width="260" alt="Airline Values in a Tailspin" />](https://chartforgeai.com/charts/pillar-cadence-195) | **Airline Values in a Tailspin**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-195) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-135.webp" width="260" alt="Holiday Shoppers Still Love Black Friday but They Are…" />](https://chartforgeai.com/charts/bar-cadence-135) | **Holiday Shoppers Still Love Black Friday but They Are…**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-135) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-923.webp" width="260" alt="Diy Travel Destinations" />](https://chartforgeai.com/charts/chart-mosaic-923) | **Diy Travel Destinations**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-923) |
 
-👉 **[Read full Drop #45 breakdown](./drops/drop-045-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #47 breakdown](./drops/drop-047-consumer-retail-growth.md)**
 
 ---
 
