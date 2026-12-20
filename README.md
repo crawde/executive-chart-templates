@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#47 · 2026-12-19): Consumer & Retail
+## Latest Drop (#49 · 2026-12-20): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-204.webp" width="260" alt="Myth Busting in Marketing" />](https://chartforgeai.com/charts/bar-cadence-204) | **Myth Busting in Marketing**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-204) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-992.webp" width="260" alt="A Perfect Storm for Consumer Packaged Goods" />](https://chartforgeai.com/charts/chart-mosaic-992) | **A Perfect Storm for Consumer Packaged Goods**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-992) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-195.webp" width="260" alt="Airline Values in a Tailspin" />](https://chartforgeai.com/charts/pillar-cadence-195) | **Airline Values in a Tailspin**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-195) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-135.webp" width="260" alt="Holiday Shoppers Still Love Black Friday but They Are…" />](https://chartforgeai.com/charts/bar-cadence-135) | **Holiday Shoppers Still Love Black Friday but They Are…**<br/><sub>Bars & Stacks editorial layout for consumer & retail — customize theme colors, upload CSV/…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-135) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-923.webp" width="260" alt="Diy Travel Destinations" />](https://chartforgeai.com/charts/chart-mosaic-923) | **Diy Travel Destinations**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-923) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-57.webp" width="260" alt="Skills Reset for the AI Age" />](https://chartforgeai.com/charts/chart-mosaic-57) | **Skills Reset for the AI Age**<br/><sub>Our Skill Change Index assesses how automation exposure varies across skills.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-57) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-10.webp" width="260" alt="A Slower Tech Tempo in Europe" />](https://chartforgeai.com/charts/pillar-cadence-10) | **A Slower Tech Tempo in Europe**<br/><sub>Technology, media, and telecommunications is growing more slowly in Europe than in other p…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-10) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-18.webp" width="260" alt="The Data Center Dividend" />](https://chartforgeai.com/charts/bar-cadence-18) | **The Data Center Dividend**<br/><sub>$6.7 trillion of capital expenditure will be cumulatively deployed for data center infrast…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-18) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-51.webp" width="260" alt="The Future of AI Workloads" />](https://chartforgeai.com/charts/chart-mosaic-51) | **The Future of AI Workloads**<br/><sub>Inference workloads could make up more than 40 percent of data center demand in 2030, grow…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-51) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-49.webp" width="260" alt="AI Adjusts the Software Bill" />](https://chartforgeai.com/charts/chart-mosaic-49) | **AI Adjusts the Software Bill**<br/><sub>As AI introduces new variable costs, more software vendors are turning to consumption-base…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-49) |
 
-👉 **[Read full Drop #47 breakdown](./drops/drop-047-consumer-retail-growth.md)**
+👉 **[Read full Drop #49 breakdown](./drops/drop-049-ai-and-compute-strategy.md)**
 
 ---
 
