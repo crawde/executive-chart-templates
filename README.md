@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#49 · 2026-12-20): AI & Tech
+## Latest Drop (#51 · 2026-12-21): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-57.webp" width="260" alt="Skills Reset for the AI Age" />](https://chartforgeai.com/charts/chart-mosaic-57) | **Skills Reset for the AI Age**<br/><sub>Our Skill Change Index assesses how automation exposure varies across skills.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-57) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-10.webp" width="260" alt="A Slower Tech Tempo in Europe" />](https://chartforgeai.com/charts/pillar-cadence-10) | **A Slower Tech Tempo in Europe**<br/><sub>Technology, media, and telecommunications is growing more slowly in Europe than in other p…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-10) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-18.webp" width="260" alt="The Data Center Dividend" />](https://chartforgeai.com/charts/bar-cadence-18) | **The Data Center Dividend**<br/><sub>$6.7 trillion of capital expenditure will be cumulatively deployed for data center infrast…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-18) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-51.webp" width="260" alt="The Future of AI Workloads" />](https://chartforgeai.com/charts/chart-mosaic-51) | **The Future of AI Workloads**<br/><sub>Inference workloads could make up more than 40 percent of data center demand in 2030, grow…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-51) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-49.webp" width="260" alt="AI Adjusts the Software Bill" />](https://chartforgeai.com/charts/chart-mosaic-49) | **AI Adjusts the Software Bill**<br/><sub>As AI introduces new variable costs, more software vendors are turning to consumption-base…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-49) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-189.webp" width="260" alt="Sustainable Farming Takes Root" />](https://chartforgeai.com/charts/bar-cadence-189) | **Sustainable Farming Takes Root**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-189) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-177.webp" width="260" alt="Energys Next Chapter" />](https://chartforgeai.com/charts/pillar-cadence-177) | **Energys Next Chapter**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-177) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-292.webp" width="260" alt="America's Evolving Economic Edge" />](https://chartforgeai.com/charts/chart-mosaic-292) | **America's Evolving Economic Edge**<br/><sub>The United States overtook the United Kingdom as the world’s leading manufacturing power b…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-292) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-36.webp" width="260" alt="Mining for Resilience" />](https://chartforgeai.com/charts/chart-mosaic-36) | **Mining for Resilience**<br/><sub>Metals and mining emissions are projected to decrease by a modest 6 percent by 2035.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-36) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-77.webp" width="260" alt="Removing Carbon One Solution at a Time" />](https://chartforgeai.com/charts/bar-cadence-77) | **Removing Carbon One Solution at a Time**<br/><sub>• Slide 4: Blue carbon management—enhancing carbon uptake and storage of carbon dioxide in…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-77) |
 
-👉 **[Read full Drop #49 breakdown](./drops/drop-049-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #51 breakdown](./drops/drop-051-clean-energy-grid-transition.md)**
 
 ---
 
