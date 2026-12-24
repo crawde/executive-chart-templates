@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#55 · 2026-12-23): Consumer & Retail
+## Latest Drop (#57 · 2026-12-24): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-919.webp" width="260" alt="A Luxe Travel Shift" />](https://chartforgeai.com/charts/chart-mosaic-919) | **A Luxe Travel Shift**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-919) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-136.webp" width="260" alt="How E Commerce Share of Retail Soared Across the Globe…" />](https://chartforgeai.com/charts/pillar-cadence-136) | **How E Commerce Share of Retail Soared Across the Globe…**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-136) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-915.webp" width="260" alt="Travel Takes Off from New Markets" />](https://chartforgeai.com/charts/chart-mosaic-915) | **Travel Takes Off from New Markets**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-915) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-920.webp" width="260" alt="Product Marketing Magic" />](https://chartforgeai.com/charts/chart-mosaic-920) | **Product Marketing Magic**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-920) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-904.webp" width="260" alt="The Future of Food" />](https://chartforgeai.com/charts/chart-mosaic-904) | **The Future of Food**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-904) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-42.webp" width="260" alt="AI Transformers Versus Tinkerers" />](https://chartforgeai.com/charts/chart-mosaic-42) | **AI Transformers Versus Tinkerers**<br/><sub>High performers are more likely than others to expect their organizations to use AI for en…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-42) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-05.webp" width="260" alt="Data Center Demands" />](https://chartforgeai.com/charts/pillar-cadence-05) | **Data Center Demands**<br/><sub>Both AI and non-AI workloads will be key drivers of global data center capacity demand gro…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-05) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-17.webp" width="260" alt="Robotics Grasps New Possibilities" />](https://chartforgeai.com/charts/bar-cadence-17) | **Robotics Grasps New Possibilities**<br/><sub>Foundation models could revolutionize dexterity in robots.</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-17) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-04.webp" width="260" alt="Order up Its Food to Go" />](https://chartforgeai.com/charts/pillar-cadence-04) | **Order up Its Food to Go**<br/><sub>Venture capitalists have started shifting their investments toward horizon three technolog…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-04) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-03.webp" width="260" alt="Exploring Export Controls" />](https://chartforgeai.com/charts/pillar-cadence-03) | **Exploring Export Controls**<br/><sub>Recent US tightening of export controls on semiconductors has not reduced chip exports.</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-03) |
 
-👉 **[Read full Drop #55 breakdown](./drops/drop-055-consumer-retail-growth.md)**
+👉 **[Read full Drop #57 breakdown](./drops/drop-057-ai-and-compute-strategy.md)**
 
 ---
 
