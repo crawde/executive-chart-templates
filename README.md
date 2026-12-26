@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#59 · 2026-12-25): Energy & Climate
+## Latest Drop (#61 · 2026-12-26): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-19.webp" width="260" alt="Amped up Battery Demand" />](https://chartforgeai.com/charts/chart-mosaic-19) | **Amped up Battery Demand**<br/><sub>Global battery demand is expected to increase through 2030 in all scenarios.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-19) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-280.webp" width="260" alt="Bolstering the Energy Talent Pipeline" />](https://chartforgeai.com/charts/pillar-cadence-280) | **Bolstering the Energy Talent Pipeline**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-280) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-200.webp" width="260" alt="Sustainable Sources for Fabs" />](https://chartforgeai.com/charts/bar-cadence-200) | **Sustainable Sources for Fabs**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-200) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-18.webp" width="260" alt="Rural America's Diverse Realities" />](https://chartforgeai.com/charts/chart-mosaic-18) | **Rural America's Diverse Realities**<br/><sub>The rural archetypes can be ranked by their outcomes for residents, with agricultural powe…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-18) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-13.webp" width="260" alt="Drilling Down on Geothermal Capacity" />](https://chartforgeai.com/charts/chart-mosaic-13) | **Drilling Down on Geothermal Capacity**<br/><sub>The total market potential for enhanced geothermal systems in the United States by 2050 is…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-13) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-174.webp" width="260" alt="Outpatient Care Without Leaving the Couch" />](https://chartforgeai.com/charts/pillar-cadence-174) | **Outpatient Care Without Leaving the Couch**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-174) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-174.webp" width="260" alt="Murphys Law Pharma Edition" />](https://chartforgeai.com/charts/bar-cadence-174) | **Murphys Law Pharma Edition**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-174) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-955.webp" width="260" alt="Retail and Hospitalitys Workforce Woes" />](https://chartforgeai.com/charts/chart-mosaic-955) | **Retail and Hospitalitys Workforce Woes**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-955) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-171.webp" width="260" alt="Gen Z Reluctant to Seek Behavioral Health Help" />](https://chartforgeai.com/charts/pillar-cadence-171) | **Gen Z Reluctant to Seek Behavioral Health Help**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-171) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-158.webp" width="260" alt="Mental Health Stigma Persists" />](https://chartforgeai.com/charts/bar-cadence-158) | **Mental Health Stigma Persists**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-158) |
 
-👉 **[Read full Drop #59 breakdown](./drops/drop-059-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #61 breakdown](./drops/drop-061-healthcare-biotech-outcomes.md)**
 
 ---
 
