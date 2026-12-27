@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#61 · 2026-12-26): Healthcare
+## Latest Drop (#63 · 2026-12-27): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-174.webp" width="260" alt="Outpatient Care Without Leaving the Couch" />](https://chartforgeai.com/charts/pillar-cadence-174) | **Outpatient Care Without Leaving the Couch**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-174) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-174.webp" width="260" alt="Murphys Law Pharma Edition" />](https://chartforgeai.com/charts/bar-cadence-174) | **Murphys Law Pharma Edition**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-174) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-955.webp" width="260" alt="Retail and Hospitalitys Workforce Woes" />](https://chartforgeai.com/charts/chart-mosaic-955) | **Retail and Hospitalitys Workforce Woes**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-955) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-171.webp" width="260" alt="Gen Z Reluctant to Seek Behavioral Health Help" />](https://chartforgeai.com/charts/pillar-cadence-171) | **Gen Z Reluctant to Seek Behavioral Health Help**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-171) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-158.webp" width="260" alt="Mental Health Stigma Persists" />](https://chartforgeai.com/charts/bar-cadence-158) | **Mental Health Stigma Persists**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-158) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-898.webp" width="260" alt="Latinos Underrepresented in Entertainment" />](https://chartforgeai.com/charts/chart-mosaic-898) | **Latinos Underrepresented in Entertainment**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-898) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-113.webp" width="260" alt="Consumers Who Switched Brands During the Pandemic Most…" />](https://chartforgeai.com/charts/pillar-cadence-113) | **Consumers Who Switched Brands During the Pandemic Most…**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-113) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-891.webp" width="260" alt="You Better Shop Around" />](https://chartforgeai.com/charts/chart-mosaic-891) | **You Better Shop Around**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-891) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-235.webp" width="260" alt="Leisure Travels Peaks and Valleys" />](https://chartforgeai.com/charts/chart-mosaic-235) | **Leisure Travels Peaks and Valleys**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-235) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-102.webp" width="260" alt="Some Changes to Grocery Shopping Habits Likely to Stick…" />](https://chartforgeai.com/charts/pillar-cadence-102) | **Some Changes to Grocery Shopping Habits Likely to Stick…**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-102) |
 
-👉 **[Read full Drop #61 breakdown](./drops/drop-061-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #63 breakdown](./drops/drop-063-consumer-retail-growth.md)**
 
 ---
 
