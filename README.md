@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#63 · 2026-12-27): Consumer & Retail
+## Latest Drop (#65 · 2026-12-28): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-898.webp" width="260" alt="Latinos Underrepresented in Entertainment" />](https://chartforgeai.com/charts/chart-mosaic-898) | **Latinos Underrepresented in Entertainment**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-898) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-113.webp" width="260" alt="Consumers Who Switched Brands During the Pandemic Most…" />](https://chartforgeai.com/charts/pillar-cadence-113) | **Consumers Who Switched Brands During the Pandemic Most…**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-113) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-891.webp" width="260" alt="You Better Shop Around" />](https://chartforgeai.com/charts/chart-mosaic-891) | **You Better Shop Around**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-891) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-235.webp" width="260" alt="Leisure Travels Peaks and Valleys" />](https://chartforgeai.com/charts/chart-mosaic-235) | **Leisure Travels Peaks and Valleys**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-235) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-102.webp" width="260" alt="Some Changes to Grocery Shopping Habits Likely to Stick…" />](https://chartforgeai.com/charts/pillar-cadence-102) | **Some Changes to Grocery Shopping Habits Likely to Stick…**<br/><sub>Columns & Flows editorial layout for consumer & retail — customize theme colors, upload CS…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-102) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-64.webp" width="260" alt="Balancing Tech Budgets in the AI Era" />](https://chartforgeai.com/charts/pillar-cadence-64) | **Balancing Tech Budgets in the AI Era**<br/><sub>Deliberate modernizers prioritize change investment across all tech towers to strengthen c…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-64) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-13.webp" width="260" alt="R&D Recharged by AI" />](https://chartforgeai.com/charts/bar-cadence-13) | **R&D Recharged by AI**<br/><sub>AI can boost R&D throughput by accelerating design generation, research operations, and de…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-13) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-77.webp" width="260" alt="Transparency and Trust for AI in Nursing" />](https://chartforgeai.com/charts/chart-mosaic-77) | **Transparency and Trust for AI in Nursing**<br/><sub>Data security and privacy along with evidence of AI effectiveness are the top-cited approa…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-77) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-06.webp" width="260" alt="Africa's Gen AI Potential" />](https://chartforgeai.com/charts/bar-cadence-06) | **Africa's Gen AI Potential**<br/><sub>Gen AI could unlock $61 billion to $103 billion of economic value across sectors in Africa…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-06) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-04.webp" width="260" alt="India's Digital Leap" />](https://chartforgeai.com/charts/bar-cadence-04) | **India's Digital Leap**<br/><sub>The value of transactions conducted through India’s Open Network for Digital Commerce is p…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-04) |
 
-👉 **[Read full Drop #63 breakdown](./drops/drop-063-consumer-retail-growth.md)**
+👉 **[Read full Drop #65 breakdown](./drops/drop-065-ai-and-compute-strategy.md)**
 
 ---
 
