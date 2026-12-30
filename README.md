@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#67 · 2026-12-29): Energy & Climate
+## Latest Drop (#69 · 2026-12-30): Healthcare
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-02.webp" width="260" alt="Fashion's Emission Outliers" />](https://chartforgeai.com/charts/chart-mosaic-02) | **Fashion's Emission Outliers**<br/><sub>The emissions intensity of suppliers within manufacturing countries varies widely.</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-02) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-274.webp" width="260" alt="Power Full Planning" />](https://chartforgeai.com/charts/pillar-cadence-274) | **Power Full Planning**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-274) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-170.webp" width="260" alt="Powering Down Emissions" />](https://chartforgeai.com/charts/bar-cadence-170) | **Powering Down Emissions**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-170) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-03.webp" width="260" alt="Utilities Water Worries" />](https://chartforgeai.com/charts/chart-mosaic-03) | **Utilities Water Worries**<br/><sub>Utilities in the US are expected to face two primary climate-related hazards in the coming…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-03) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-287.webp" width="260" alt="Powering the Future" />](https://chartforgeai.com/charts/chart-mosaic-287) | **Powering the Future**<br/><sub>Adoption of energy and sustainability technologies and of cloud and edge computing varies …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-287) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-241.webp" width="260" alt="Leveling up in Healthcare" />](https://chartforgeai.com/charts/pillar-cadence-241) | **Leveling up in Healthcare**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-241) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-943.webp" width="260" alt="Taking the Pulse of Women's Heart Health" />](https://chartforgeai.com/charts/chart-mosaic-943) | **Taking the Pulse of Women's Heart Health**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-943) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-114.webp" width="260" alt="The US Food Service Industry May Take Four Years to…" />](https://chartforgeai.com/charts/bar-cadence-114) | **The US Food Service Industry May Take Four Years to…**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-114) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-93.webp" width="260" alt="Strategically Important German Mittelstand Hit Hard by…" />](https://chartforgeai.com/charts/bar-cadence-93) | **Strategically Important German Mittelstand Hit Hard by…**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-93) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-929.webp" width="260" alt="Why Women's Health Lags Behind Men's" />](https://chartforgeai.com/charts/chart-mosaic-929) | **Why Women's Health Lags Behind Men's**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-929) |
 
-👉 **[Read full Drop #67 breakdown](./drops/drop-067-clean-energy-grid-transition.md)**
+👉 **[Read full Drop #69 breakdown](./drops/drop-069-healthcare-biotech-outcomes.md)**
 
 ---
 
