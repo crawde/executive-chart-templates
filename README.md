@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#69 · 2026-12-30): Healthcare
+## Latest Drop (#71 · 2026-12-31): Consumer & Retail
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-241.webp" width="260" alt="Leveling up in Healthcare" />](https://chartforgeai.com/charts/pillar-cadence-241) | **Leveling up in Healthcare**<br/><sub>Columns & Flows editorial layout for healthcare — customize theme colors, upload CSV/JSON,…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-241) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-943.webp" width="260" alt="Taking the Pulse of Women's Heart Health" />](https://chartforgeai.com/charts/chart-mosaic-943) | **Taking the Pulse of Women's Heart Health**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-943) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-114.webp" width="260" alt="The US Food Service Industry May Take Four Years to…" />](https://chartforgeai.com/charts/bar-cadence-114) | **The US Food Service Industry May Take Four Years to…**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-114) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-93.webp" width="260" alt="Strategically Important German Mittelstand Hit Hard by…" />](https://chartforgeai.com/charts/bar-cadence-93) | **Strategically Important German Mittelstand Hit Hard by…**<br/><sub>Bars & Stacks editorial layout for healthcare — customize theme colors, upload CSV/JSON, o…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-93) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-929.webp" width="260" alt="Why Women's Health Lags Behind Men's" />](https://chartforgeai.com/charts/chart-mosaic-929) | **Why Women's Health Lags Behind Men's**<br/><sub>Multi-Panel editorial layout for healthcare — customize theme colors, upload CSV/JSON, or …</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-929) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-860.webp" width="260" alt="Broader Travel Horizons" />](https://chartforgeai.com/charts/chart-mosaic-860) | **Broader Travel Horizons**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-860) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-851.webp" width="260" alt="Holiday Shopping Jitters" />](https://chartforgeai.com/charts/chart-mosaic-851) | **Holiday Shopping Jitters**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-851) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-991.webp" width="260" alt="Airlines Sputtering Recovery" />](https://chartforgeai.com/charts/chart-mosaic-991) | **Airlines Sputtering Recovery**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-991) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-849.webp" width="260" alt="Seafood Without the Sea" />](https://chartforgeai.com/charts/chart-mosaic-849) | **Seafood Without the Sea**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-849) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-812.webp" width="260" alt="Stream Shop Repeat" />](https://chartforgeai.com/charts/chart-mosaic-812) | **Stream Shop Repeat**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-812) |
 
-👉 **[Read full Drop #69 breakdown](./drops/drop-069-healthcare-biotech-outcomes.md)**
+👉 **[Read full Drop #71 breakdown](./drops/drop-071-consumer-retail-growth.md)**
 
 ---
 
