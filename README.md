@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#71 · 2026-12-31): Consumer & Retail
+## Latest Drop (#73 · 2027-01-01): AI & Tech
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-860.webp" width="260" alt="Broader Travel Horizons" />](https://chartforgeai.com/charts/chart-mosaic-860) | **Broader Travel Horizons**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-860) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-851.webp" width="260" alt="Holiday Shopping Jitters" />](https://chartforgeai.com/charts/chart-mosaic-851) | **Holiday Shopping Jitters**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-851) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-991.webp" width="260" alt="Airlines Sputtering Recovery" />](https://chartforgeai.com/charts/chart-mosaic-991) | **Airlines Sputtering Recovery**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-991) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-849.webp" width="260" alt="Seafood Without the Sea" />](https://chartforgeai.com/charts/chart-mosaic-849) | **Seafood Without the Sea**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-849) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-812.webp" width="260" alt="Stream Shop Repeat" />](https://chartforgeai.com/charts/chart-mosaic-812) | **Stream Shop Repeat**<br/><sub>Multi-Panel editorial layout for consumer & retail — customize theme colors, upload CSV/JS…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-812) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-03.webp" width="260" alt="VC Sees Green Shoots on the Horizon" />](https://chartforgeai.com/charts/bar-cadence-03) | **VC Sees Green Shoots on the Horizon**<br/><sub>Venture capitalists have started shifting their investments toward horizon three technolog…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-03) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-71.webp" width="260" alt="The Agentic Real Estate Workforce" />](https://chartforgeai.com/charts/chart-mosaic-71) | **The Agentic Real Estate Workforce**<br/><sub>Extensive collaboration between people and AI-enabled agents and robots in many roles coul…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-71) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-66.webp" width="260" alt="The Digital Edge in Small Business Banking" />](https://chartforgeai.com/charts/pillar-cadence-66) | **The Digital Edge in Small Business Banking**<br/><sub>Revenues from small and medium-size enterprises account for more than a fifth of global ba…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-66) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-67.webp" width="260" alt="Gen AI's ROI" />](https://chartforgeai.com/charts/bar-cadence-67) | **Gen AI's ROI**<br/><sub>Organizations increasingly see gen AI’s effects on revenues in the business units using th…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-67) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-87.webp" width="260" alt="Gen AI's Automation Boost" />](https://chartforgeai.com/charts/bar-cadence-87) | **Gen AI's Automation Boost**<br/><sub>Bars & Stacks editorial layout for ai & tech — customize theme colors, upload CSV/JSON, or…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-87) |
 
-👉 **[Read full Drop #71 breakdown](./drops/drop-071-consumer-retail-growth.md)**
+👉 **[Read full Drop #73 breakdown](./drops/drop-073-ai-and-compute-strategy.md)**
 
 ---
 
