@@ -8,17 +8,17 @@ Curated publication-grade chart templates from **[ChartForge](https://chartforge
 
 ---
 
-## Latest Drop (#73 · 2027-01-01): AI & Tech
+## Latest Drop (#75 · 2027-01-02): Energy & Climate
 
 | Preview | Template | Archetype | Remix |
 |---|---|---|---|
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-03.webp" width="260" alt="VC Sees Green Shoots on the Horizon" />](https://chartforgeai.com/charts/bar-cadence-03) | **VC Sees Green Shoots on the Horizon**<br/><sub>Venture capitalists have started shifting their investments toward horizon three technolog…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-03) |
-| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-71.webp" width="260" alt="The Agentic Real Estate Workforce" />](https://chartforgeai.com/charts/chart-mosaic-71) | **The Agentic Real Estate Workforce**<br/><sub>Extensive collaboration between people and AI-enabled agents and robots in many roles coul…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-71) |
-| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-66.webp" width="260" alt="The Digital Edge in Small Business Banking" />](https://chartforgeai.com/charts/pillar-cadence-66) | **The Digital Edge in Small Business Banking**<br/><sub>Revenues from small and medium-size enterprises account for more than a fifth of global ba…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-66) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-67.webp" width="260" alt="Gen AI's ROI" />](https://chartforgeai.com/charts/bar-cadence-67) | **Gen AI's ROI**<br/><sub>Organizations increasingly see gen AI’s effects on revenues in the business units using th…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-67) |
-| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-87.webp" width="260" alt="Gen AI's Automation Boost" />](https://chartforgeai.com/charts/bar-cadence-87) | **Gen AI's Automation Boost**<br/><sub>Bars & Stacks editorial layout for ai & tech — customize theme colors, upload CSV/JSON, or…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-87) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-380.webp" width="260" alt="Solar Installation Swings with Policy Shifts" />](https://chartforgeai.com/charts/chart-mosaic-380) | **Solar Installation Swings with Policy Shifts**<br/><sub>Multi-Panel editorial layout for energy & climate — customize theme colors, upload CSV/JSO…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-380) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-266.webp" width="260" alt="Clean Energy Is So Metal" />](https://chartforgeai.com/charts/pillar-cadence-266) | **Clean Energy Is So Metal**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-266) |
+| [<img src="https://chartforgeai.com/samples/charter/bar-cadence-151.webp" width="260" alt="The Changing Gas Station" />](https://chartforgeai.com/charts/bar-cadence-151) | **The Changing Gas Station**<br/><sub>Bars & Stacks editorial layout for energy & climate — customize theme colors, upload CSV/J…</sub> | `Bars & Stacks` | [Customize →](https://chartforgeai.com/charts/bar-cadence-151) |
+| [<img src="https://chartforgeai.com/samples/charter/chart-mosaic-573.webp" width="260" alt="Europe's Power in Play" />](https://chartforgeai.com/charts/chart-mosaic-573) | **Europe's Power in Play**<br/><sub>Multi-Panel editorial layout for energy & climate — customize theme colors, upload CSV/JSO…</sub> | `Multi-Panel` | [Customize →](https://chartforgeai.com/charts/chart-mosaic-573) |
+| [<img src="https://chartforgeai.com/samples/charter/pillar-cadence-262.webp" width="260" alt="From Poverty to Empowerment" />](https://chartforgeai.com/charts/pillar-cadence-262) | **From Poverty to Empowerment**<br/><sub>Columns & Flows editorial layout for energy & climate — customize theme colors, upload CSV…</sub> | `Columns & Flows` | [Customize →](https://chartforgeai.com/charts/pillar-cadence-262) |
 
-👉 **[Read full Drop #73 breakdown](./drops/drop-073-ai-and-compute-strategy.md)**
+👉 **[Read full Drop #75 breakdown](./drops/drop-075-clean-energy-grid-transition.md)**
 
 ---
 
